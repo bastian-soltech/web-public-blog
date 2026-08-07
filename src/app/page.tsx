@@ -1,12 +1,13 @@
 import Hero from "@/components/sections/hero";
-import Image from "next/image";
 import Benefit from "@/components/sections/benefit";
+import Faq from "@/components/sections/faq";
 
 export default function Home() {
   return (
     <div>
-    <Hero/>
-    <Benefit/>
+      <Hero />
+      <Benefit />
+      <Faq />
     </div>
   );
 }
